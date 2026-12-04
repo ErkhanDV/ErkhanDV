@@ -1,7 +1,4 @@
 ### 👋 Hi there, my name is Denis
-[🚀 Click to visit My Space!](https://erkhan-cv.vercel.app/)
-
-🔭 I’m currently at <a href="https://www.naumen.ru/" color="orange"><b>NAUMEN</b></a>.
 
 <a href="https://www.codewars.com/users/ErkhanDV">
   <img src="https://github.r2v.ch/codewars?user=ErkhanDV&stroke=%23BB432C" />
